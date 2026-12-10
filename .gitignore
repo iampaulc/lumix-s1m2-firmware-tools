@@ -1,0 +1,5 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
+S1m2_V15.bin
